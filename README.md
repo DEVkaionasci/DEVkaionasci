@@ -1,22 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D10,50:14181F,100:0B0D10&height=170&section=header&text=Kaio%20Nascimento&fontSize=46&fontColor=F5F7FA&fontAlignY=44&animation=fadeIn&desc=ADS%20%E2%80%A2%20Full-Stack%20%26%20Backend%20Developer&descAlignY=70&descSize=16&descColor=9BA3AF" width="100%" alt="Kaio Nascimento" />
+<img src="./assets/header.svg" width="100%" alt="Kaio Nascimento — ADS · Backend & Full-Stack Developer" />
 
 <br/>
 
-<a href="https://github.com/DEVkaionasci">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=E5E7EB&center=true&vCenter=true&width=640&height=34&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas+%E2%80%94+IFBAIANO;Desenvolvimento+Backend+%26+Full-Stack+%28Python%2C+TypeScript%2C+Java%29;Construindo+aplica%C3%A7%C3%B5es+reais%2C+um+commit+por+vez" alt="Typing SVG" />
-</a>
+<a href="https://github.com/DEVkaionasci"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=E5E7EB&center=true&vCenter=true&width=640&height=32&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas+%E2%80%94+IFBAIANO;Desenvolvimento+Backend+%26+Full-Stack+%28Python%2C+TypeScript%2C+Java%29;Construindo+aplica%C3%A7%C3%B5es+reais%2C+um+commit+por+vez" alt="Typing SVG" /></a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/devkaio-nascimento/">
-  <img src="https://img.shields.io/badge/LinkedIn-111318?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://estudo-concurso-six.vercel.app">
-  <img src="https://img.shields.io/badge/Estudo_Concurso-Live-111318?style=for-the-badge&logo=vercel&logoColor=white" alt="Estudo Concurso Live" />
-</a>
-<img src="https://img.shields.io/badge/Bahia%2C_BR-111318?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bahia, Brasil" />
+<a href="https://www.linkedin.com/in/devkaio-nascimento/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+<a href="https://estudo-concurso-six.vercel.app"><img src="https://img.shields.io/badge/Estudo_Concurso-Live-111318?style=for-the-badge&logo=vercel&logoColor=white" alt="Estudo Concurso Live" /></a>&nbsp;
 <img src="https://komarev.com/ghpvc/?username=DEVkaionasci&label=Visitas&color=111318&style=for-the-badge" alt="Visitas" />
 
 </div>
@@ -53,7 +46,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/DEVkaionasci/estudo-concurso">Estudo Concurso</a> &nbsp;·&nbsp; <a href="https://estudo-concurso-six.vercel.app">App ao vivo ↗</a></h4>
+      <h4><a href="https://github.com/DEVkaionasci/estudo-concurso">Estudo Concurso</a> &nbsp;·&nbsp; <a href="https://estudo-concurso-six.vercel.app">Acessar app</a></h4>
       <p>
         Plataforma web full-stack para preparação de concursos públicos com trilhas personalizáveis, questões reais com texto-base, revisão espaçada (1/7/30d), caderno de erros exportável, simulados cronometrados e Tutor IA.
       </p>
